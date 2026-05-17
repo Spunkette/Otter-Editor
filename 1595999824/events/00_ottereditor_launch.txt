@@ -1,0 +1,104 @@
+namespace = clam
+
+planet_event = {
+    id = clam.18
+    hide_window = yes
+   is_triggered_only = yes
+    
+    #trigger = {
+        #FROM = {
+            #is_multiplayer = no
+        #}
+    #}
+
+   immediate = {
+        if = {
+           limit = {
+                is_multiplayer = no
+                
+                FROM = {
+                   is_ai = no
+                }
+            }
+            
+            save_event_target_as = ott_target
+            
+            if = {
+               limit = {
+                    NOT = { any_country = { is_country_type = ott_country } }
+                }
+                
+                create_country = {
+                    name = "Otter Editor Observer"
+                    type = ott_country
+                }
+            }
+        
+            random_country = {
+                limit = { is_country_type = ott_country }
+                save_event_target_as = ott_observer
+            }
+            
+            if = {
+                limit = {
+                    OR  = {
+                        NOT = { FROM = { is_same_value = event_target:ott_observer } }
+                        NOT = { exists = event_target:ott_player }
+                    }
+                }
+                controller = { save_global_event_target_as = ott_player }
+            }
+            
+            controller = { country_event = { id = ottereditor.1000 } }
+        }
+    }
+}
+
+country_event = {
+    id = clam.2
+    hide_window = yes
+    is_triggered_only = yes
+
+    immediate = {
+        set_country_flag = hidden_otter   
+    }
+}
+
+country_event = {
+    id = clam.3
+    hide_window = yes
+    is_triggered_only = yes
+
+    immediate = {
+        remove_country_flag = hidden_otter   
+    }
+    
+}
+
+
+
+planet_event = {
+    id = clam.1
+    hide_window = yes
+    is_triggered_only = yes
+  
+    immediate = {
+        
+	    Root = { set_planet_flag = decision_ottereditor }
+        
+            
+      country_event = { id = ottereditor.intd } 
+		
+		
+    }
+}
+
+country_event = {
+    id = clam.12
+    hide_window = yes
+    is_triggered_only = yes
+  
+    immediate = {     
+        country_event = { id = ottereditor.intd } 
+    }
+}

@@ -1,0 +1,409 @@
+namespace = ottereditor
+
+# Galaxy and Events Menu
+country_event = {
+    id = ottereditor.12
+	title = ottereditor.1.name
+	desc = ottereditor.12.desc
+	picture = GFX_evt_binary_stars
+	is_triggered_only = yes	
+
+	option = {
+        name = ottereditor.12.a
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.13 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.12.e
+        
+        allow = {
+            OR ={ 
+                host_has_dlc = "Utopia"
+                host_has_dlc = "Megacorp"
+            }
+
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.21 }
+        }
+	}
+	
+    option = {
+        name = ottereditor.12.f
+        
+        trigger = {
+            event_target:ott_target.solar_system = {
+                NOT = { has_star_flag = abandoned_gateway }
+            }
+        }
+        
+        custom_tooltip = ottereditor.12.gwt
+        
+        event_target:ott_target.solar_system = {
+            spawn_megastructure = {
+			    type = "gateway_ruined"
+			    random_pos = yes
+			    orbit_angle = 360		# range of the randomization
+		    }
+		}
+		    
+        hidden_effect = {
+            event_target:ott_target.solar_system = { set_star_flag = abandoned_gateway }
+            country_event = { id = ottereditor.12 }
+        }
+    }
+ 
+    option = {
+        name = ottereditor.12.h
+        
+        trigger = {
+            event_target:ott_target.solar_system = {
+                NOT = { has_star_flag = lgate }
+            }
+        }
+        
+        custom_tooltip = ottereditor.12.lgate
+        
+        event_target:ott_target.solar_system = {
+            spawn_megastructure = {
+			    type = "lgate_base"
+			    random_pos = yes
+                orbit_angle = 90	
+                orbit_distance = 40
+		    }
+		}
+		    
+        hidden_effect = {
+            event_target:ott_target.solar_system = { set_star_flag = lgate }
+            country_event = { id = ottereditor.12 }
+        }
+    } 
+	
+    option = {
+        name = ottereditor.12.g
+        
+        trigger = {
+            event_target:ott_target.solar_system = {
+                any_system_megastructure = { is_megastructure_type = gateway_ruined }
+            }
+        }
+        
+        event_target:ott_target.solar_system = {
+            random_system_megastructure = {
+                limit = { is_megastructure_type = gateway_ruined }
+                remove_megastructure = this
+            }
+        }
+                
+        hidden_effect = {
+            event_target:ott_target.solar_system = { remove_star_flag = abandoned_gateway }
+            country_event = { id = ottereditor.12 }
+        }
+    }
+
+    option = {
+        name = ottereditor.12.i
+        
+        trigger = {
+            event_target:ott_target.solar_system = {
+                any_system_megastructure = { is_megastructure_type = lgate_base }
+            }
+        }
+        
+        event_target:ott_target.solar_system = {
+            random_system_megastructure = {
+                limit = { is_megastructure_type = lgate_base }
+                remove_megastructure = this
+            }
+        }
+                
+        hidden_effect = {
+            event_target:ott_target.solar_system = { remove_star_flag = lgate }
+            country_event = { id = ottereditor.12 }
+        }
+    }	
+	
+	option = {
+        name = ottereditor.12.b
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.15 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.12.d
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.18 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+		    country_event = { id = ottereditor.1000 }
+	    }
+	}
+}
+
+
+
+country_event = {
+    id = ottereditor.14
+    hide_window = yes
+    is_triggered_only = yes
+    
+    immediate = {
+        create_message = { 
+			type = EVENT_MESSAGE_TYPE
+			localization = ottereditor.sys_ping_message
+			days = 0 
+			target = event_target:ott_ping_target
+		}
+	}
+}
+
+country_event = {
+    id = ottereditor.22
+    hide_window = yes
+    is_triggered_only = yes
+    
+    immediate = {
+        if = {
+            limit = { has_global_flag = ott_spawn_adjacent }
+            event_target:ott_target.solar_system = { save_event_target_as = ott_sys_origin}
+            
+            else = {
+                random_system = {
+                    limit = {
+                        NOR = {
+                            is_fe_cluster = yes
+                            has_star_flag = empire_cluster
+                        }
+                    }
+                    save_event_target_as = ott_sys_origin
+                }
+            }
+        }
+        
+        remove_global_flag = ott_spawn_adjacent
+    }
+}
+
+# Hyperlane Editor
+country_event = {
+    id = ottereditor.15
+    title = ottereditor.1.name
+	desc = ottereditor.15.desc
+	picture = GFX_evt_ship_in_orbit
+	is_triggered_only = yes
+        
+    option = {
+        name = ottereditor.15.a
+        
+        trigger = { NOT = { exists = event_target:ott_hyp_origin } }
+        
+        hidden_effect = {
+            event_target:ott_target.solar_system = { save_global_event_target_as = ott_hyp_origin }
+            country_event = { id = ottereditor.15 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.15.b
+        
+        trigger = { exists = event_target:ott_hyp_origin }
+        
+        allow = { NOT = { exists = event_target:ott_hyp_origin } }
+
+    }
+    
+    option = {
+        name = ottereditor.15.c
+        
+        trigger = { exists = event_target:ott_hyp_origin }
+        
+        allow = { NOT = { exists = event_target:ott_hyp_origin } }
+
+    }
+    
+    option = {
+        name = ottereditor.15.d
+        
+        trigger = {
+            exists = event_target:ott_hyp_origin
+            OR = {
+                event_target:ott_hyp_origin = { is_same_value = event_target:ott_target.solar_system }
+                event_target:ott_hyp_origin = { NOT = { has_hyperlane_to = event_target:ott_target.solar_system } }
+            }
+        }
+        
+        allow = {
+            event_target:ott_hyp_origin = {
+                NOT = {
+                    is_same_value = event_target:ott_target.solar_system
+                }
+                event_target:ott_hyp_origin = { NOT = { has_hyperlane_to = event_target:ott_target.solar_system } }
+            }
+        }
+        
+        add_hyperlane = { from = event_target:ott_hyp_origin to = event_target:ott_target.solar_system }
+        
+        hidden_effect = {
+            clear_global_event_target = ott_hyp_origin
+            country_event = { id = ottereditor.15 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.15.e
+        
+        trigger = {
+            exists = event_target:ott_hyp_origin
+            event_target:ott_hyp_origin = { NOT = { is_same_value = event_target:ott_target.solar_system } }
+            event_target:ott_hyp_origin = { has_hyperlane_to = event_target:ott_target.solar_system }
+        }
+        
+        remove_hyperlane = { from = event_target:ott_hyp_origin to = event_target:ott_target.solar_system }
+        
+        hidden_effect = {
+            clear_global_event_target = ott_hyp_origin
+            country_event = { id = ottereditor.15 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.15.f
+        
+        trigger = {
+            exists = event_target:ott_hyp_origin
+        }
+        
+        hidden_effect = {
+            clear_global_event_target = ott_hyp_origin
+            country_event = { id = ottereditor.15 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.12 }
+        }
+    }
+    
+    option = {
+		name = ottereditor.exit
+	}
+}
+
+# Wormholes
+country_event = {
+    id = ottereditor.18
+    title = ottereditor.1.name
+	desc = ottereditor.18.desc
+	picture = GFX_evt_wormhole
+	is_triggered_only = yes
+	
+	option = {
+        name = ottereditor.15.a
+        
+        trigger = { NOT = { exists = event_target:ott_whl_origin } }
+        
+        allow = { event_target:ott_target.solar_system = { has_natural_wormhole = no } }
+        
+        hidden_effect = {
+            event_target:ott_target.solar_system = { save_global_event_target_as = ott_whl_origin }
+            country_event = { id = ottereditor.18 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.18.a
+        
+        trigger = { exists = event_target:ott_whl_origin }
+        
+        allow = { NOT = { exists = event_target:ott_whl_origin } }
+        
+    }
+    
+    option = {
+        name = ottereditor.15.c
+        
+        trigger = { exists = event_target:ott_whl_origin }
+        
+        allow = { NOT = { exists = event_target:ott_whl_origin } }
+        
+    }
+    
+    option = {
+        name = ottereditor.18.b
+        
+        trigger = {
+            exists = event_target:ott_whl_origin
+        }
+        
+        allow = {
+            event_target:ott_whl_origin = {
+                NOT = {
+                    is_same_value = event_target:ott_target.solar_system
+                }
+            }
+            event_target:ott_target.solar_system = { has_natural_wormhole = no }
+        }
+        
+        event_target:ott_whl_origin = { 
+            spawn_natural_wormhole = { 
+                bypass_type = wormhole  
+                random_pos = yes  
+            }
+        }
+
+
+        event_target:ott_target.solar_system = { 
+			spawn_natural_wormhole = {
+                bypass_type = wormhole
+                random_pos = yes
+            }
+            link_wormholes = event_target:ott_whl_origin
+        }
+        
+        
+        hidden_effect = {
+            clear_global_event_target = ott_whl_origin
+            country_event = { id = ottereditor.18 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.15.f
+        
+        trigger = {
+            exists = event_target:ott_whl_origin
+        }
+        
+        hidden_effect = {
+            clear_global_event_target = ott_whl_origin
+            country_event = { id = ottereditor.18 }
+        }
+    }
+	
+	option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.12 }
+        }
+    }
+    
+    option = {
+		name = ottereditor.exit
+	}
+}

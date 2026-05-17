@@ -1,0 +1,148 @@
+﻿l_english: 
+# Leader
+  otterleader_event_header:0 "Customize Leaders"
+  otterleader_event_description:0 "Customize your leaders"
+
+  otterleader_option_officials:0 "Officials"
+  otterleader_option_scientists:0 "Scientists"
+  otterleader_option_commanders:0 "Commanders"
+
+  otterleader_option_back:0 "§HBack§!"
+  otterleader_option_done:0 "§R<< DONE >>§!"
+
+  ## Special
+
+  otterleader_option_clear_all_NAME:0 "Reset all - TO-DO"
+  otterleader_option_clear_all_DESC:0 "Reset all traits on all leaders in this category"
+
+  otterleader_option_clear_negative_NAME:0 "Remove all negative"
+  otterleader_option_clear_negative_DESC:0 "Remove all negative traits on all leaders in this category"
+
+  otterleader_option_add_experience_NAME:0 "Add experience"
+  otterleader_option_add_experience_DESC:0 "Get a few options to add experience on all leaders in this category"
+
+  ## Experience
+
+  otterleader_add_experience_100_NAME:0 "100"
+  otterleader_add_experience_100_DESC:0 "Give §G100§! experience to your leaders"
+
+  otterleader_add_experience_500_NAME:0 "500"
+  otterleader_add_experience_500_DESC:0 "Give §G500§! experience to your leaders"
+
+  otterleader_add_experience_1000_NAME:0 "1 000"
+  otterleader_add_experience_1000_DESC:0 "Give §G1 000§! experience to your leaders"
+
+  otterleader_add_experience_5000_NAME:0 "5 000"
+  otterleader_add_experience_5000_DESC:0 "Give §G5 000§! experience to your leaders"
+
+  otterleader_add_experience_10000_NAME:0 "10 000"
+  otterleader_add_experience_10000_DESC:0 "Give §G10 000§! experience to your leaders"
+
+  ## Project
+
+  otterleader_PROJECT:0 "Customize Leaders"
+  otterleader_PROJECT_DESC:0 "By researching this, you will be able to customize your leaders!"
+
+ # Event
+
+  otterleader_c_event_header:0 "Customize Commanders"
+  otterleader_o_event_header:0 "Customize Officials"
+  otterleader_l_event_header:0 "Customize Leaders"
+  otterleader_s_event_header:0 "Customize Scientists"
+
+  otterleader_event_description:0 "Pick a category. You can always go back."
+
+  otterleader_option_category_generic:0 "Generic"
+  otterleader_option_category_generic_gov:0 "Generic-Governor"
+  otterleader_option_category_generic_coun:0 "Generic-Counilor"
+  otterleader_option_category_gen_vet:0 "Generic-Veteran and Special"
+  otterleader_option_category_gen_des:0 "Generic-Destiny"
+  otterleader_option_category_off_gov:0 "Official-Governor"
+  otterleader_option_category_off_coun:0 "Official-Counilor"
+  otterleader_option_category_off_adv:0 "Official-Advisor"
+  otterleader_option_category_off_amb:0 "Official-Ambassor  - TO-DO"
+  otterleader_option_category_off_del:0 "Official-Delegate  - TO-DO"
+  otterleader_option_category_off_ind:0 "Official-Industrialist"
+  otterleader_option_category_off_des:0 "Official-Destiny"
+  otterleader_option_category_off_spe:0 "Official-Special"
+  otterleader_option_category_sci_shi:0 "Scientist-Ship"
+  otterleader_option_category_sci_gov:0 "Scientist-Governor"
+  otterleader_option_category_sci_coun:0 "Scientist-Counilor"
+  otterleader_option_category_sci_ana:0 "Scientist-Analyst"
+  otterleader_option_category_sci_exp:0 "Scientist-Exporer"
+  otterleader_option_category_sci_sch:0 "Scientist-Scholar"
+  otterleader_option_category_sci_sta:0 "Scientist-Statistician"
+  otterleader_option_category_sci_ep:0 "Scientist-Expertise"
+  otterleader_option_category_sci_des:0 "Scientist-Destiny"
+  otterleader_option_category_sci_spe:0 "Scientist-Special"
+  otterleader_option_category_com_shi:0 "Commander-Ship"
+  otterleader_option_category_com_gov:0 "Commander-Governor"
+  otterleader_option_category_com_coun:0 "Commander-Counilor"
+  otterleader_option_category_com_adm:0 "Commander-Admiral"
+  otterleader_option_category_com_com:0 "Commander-Commissioner"
+  otterleader_option_category_com_gen:0 "Commander-General"
+  otterleader_option_category_com_str:0 "Commander-Strategist"
+  otterleader_option_category_com_des:0 "Commander-Destiny"
+  otterleader_option_category_com_spe:0 "Commander-Special"
+
+  ## Generic
+
+  otterleader_leader_trait_eager_DESC:0 "Leader Cost §G-50%§! Leader Cost §G-5%§!"
+  otterleader_leader_trait_eager_2_DESC:0 "Leader Cost §G-50%§! Leader Cost §G-10%§! Experience gain §G+10%§!"
+  otterleader_leader_trait_adaptable_NAME:0 "Adaptable"
+  otterleader_leader_trait_adaptable_DESC:0 "Experience gain §G+10%§!"
+  otterleader_leader_trait_adaptable_2_NAME:0 "Adaptable Tier 2"
+  otterleader_leader_trait_adaptable_2_DESC:0 "Experience gain §G+20%§!"
+  otterleader_leader_trait_resilient_NAME:0 "Resilient"
+  otterleader_leader_trait_resilient_DESC:0 "Leader age §G+10§!"
+  otterleader_leader_trait_resilient_2_NAME:0 "Resilient Tier 2"
+  otterleader_leader_trait_resilient_2_DESC:0 "Leader age §G+20§!"
+  otterleader_leader_trait_gifted_DESC:0 "Additional Leader Trait Options: §G+1§!"
+  otterleader_leader_trait_gifted_2_DESC:0 "Additional Leader Trait Options: §G+2§!"
+  otterleader_leader_trait_shroud_age_NAME:0 "Shroud Age"
+  otterleader_leader_trait_shroud_age_DESC:0 "Leader age §G+40§!"
+
+
+  otl.n: "Next§H>§"
+  otl.p: "§H<§ Previous"
+  otl.a: "All [ottleader_1.GetClass]"
+  otl.1: "[ottleader_1.GetName]"
+  otl.2: "[ottleader_2.GetName]"
+  otl.3: "[ottleader_3.GetName]"
+  otl.4: "[ottleader_4.GetName]"
+  otl.5: "[ottleader_5.GetName]"
+  otl.6: "[ottleader_6.GetName]"
+  otl.7: "[ottleader_7.GetName]"
+  otl.8: "[ottleader_8.GetName]"
+  otl.9: "[ottleader_9.GetName]"
+  otl.10: "[ottleader_10.GetName]"
+  otl.11: "[ottleader_11.GetName]"
+  otl.12: "[ottleader_12.GetName]"
+  otl.13: "[ottleader_13.GetName]"
+  otl.14: "[ottleader_14.GetName]"
+  otl.15: "[ottleader_15.GetName]"
+  otl.16: "[ottleader_16.GetName]"
+  otl.17: "[ottleader_17.GetName]"
+  otl.18: "[ottleader_18.GetName]"
+  otl.19: "[ottleader_19.GetName]"
+  otl.20: "[ottleader_20.GetName]"
+  otl.21: "[ottleader_21.GetName]"
+  otl.22: "[ottleader_22.GetName]"
+  otl.23: "[ottleader_23.GetName]"
+  otl.24: "[ottleader_24.GetName]"
+  otl.25: "[ottleader_25.GetName]"
+  otl.26: "[ottleader_26.GetName]"
+  otl.27: "[ottleader_27.GetName]"
+  otl.28: "[ottleader_28.GetName]"
+  otl.29: "[ottleader_29.GetName]"
+  otl.30: "[ottleader_30.GetName]"
+
+
+ 
+
+
+
+
+
+
+ 
