@@ -1,0 +1,2165 @@
+﻿namespace = otterleader
+
+country_event = {
+    id = otterleader.3
+    is_triggered_only = yes
+
+    title = "otterleader_o_event_header"
+    desc = "otterleader_event_description"
+    picture = GFX_evt_throne_room
+
+    option = {
+        name = "otterleader_option_clear_all_NAME"
+        custom_tooltip = "otterleader_option_clear_all_DESC"
+        hidden_effect = { country_event = { id = "otterleader.21" } }
+    }
+    option = {
+        name = "otterleader_option_clear_negative_NAME"
+        custom_tooltip = "otterleader_option_clear_negative_DESC"
+
+        hidden_effect = { country_event = { id = "otterleader.22" } }
+    }
+    option = {
+        name = "otterleader_option_add_experience_NAME"
+        custom_tooltip = "otterleader_option_add_experience_DESC"
+
+        hidden_effect = { country_event = { id = "otterleader.23" } }
+    }
+
+    option = {
+        name = "otterleader_option_category_generic"
+        hidden_effect = { country_event = { id = "otterleader.24" } }
+    }
+    option = {
+        name = "otterleader_option_category_generic_gov"
+        hidden_effect = { country_event = { id = "otterleader.25" } }
+    }
+    option = {
+        name = "otterleader_option_category_generic_coun"
+        hidden_effect = { country_event = { id = "otterleader.26" } }
+    }
+    option = {
+        name = "otterleader_option_category_off_gov"
+        hidden_effect = { country_event = { id = "otterleader.31" } }
+    }
+    option = {
+        name = "otterleader_option_category_off_coun"
+        hidden_effect = { country_event = { id = "otterleader.32" } }
+    }
+    option = {
+        name = "otterleader_option_category_gen_vet"
+        hidden_effect = { country_event = { id = "otterleader.27" } }
+    }
+    option = {
+        name = "otterleader_option_category_off_adv"
+        hidden_effect = { country_event = { id = "otterleader.33" } }
+    }
+    option = {
+        name = "otterleader_option_category_off_amb"
+        hidden_effect = { country_event = { id = "otterleader.34" } }
+    }
+    option = {
+        name = "otterleader_option_category_off_ind"
+        hidden_effect = { country_event = { id = "otterleader.35" } }
+    }
+    option = {
+        name = "otterleader_option_category_off_del"
+        hidden_effect = { country_event = { id = "otterleader.36" } }
+    }
+    option = {
+        name = "otterleader_option_category_gen_des"
+        hidden_effect = { country_event = { id = "otterleader.28" } }
+    }
+    option = {
+        name = "otterleader_option_category_off_des"
+        hidden_effect = { country_event = { id = "otterleader.37" } }
+    }
+    option = {
+        name = "otterleader_option_category_off_spe"
+        hidden_effect = { country_event = { id = "otterleader.38" } }
+    }
+
+
+
+    option = {
+        name = "otterleader_option_back"
+        hidden_effect = { country_event = { id = "otterleader.1" } }
+        every_owned_leader = {
+            remove_leader_flag = otterleader
+        } 
+    }
+	option = {
+		name = ottereditor.exit
+        every_owned_leader = {
+            remove_leader_flag = otterleader
+        }
+	}
+}
+
+country_event = {
+    id = otterleader.31
+    is_triggered_only = yes
+
+    title = "otterleader_o_event_header"
+    desc = "otterleader_option_category_off_gov"
+    picture = GFX_evt_throne_room
+
+    option = {
+        name = "leader_trait_trade_focus"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_trade_focus
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.31" }
+        }
+    }
+   
+    option = {
+        name = "leader_trait_trade_focus_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_trade_focus_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.31" }
+        }
+    }
+    
+    option = {
+        name = "otterleader_option_back"
+        hidden_effect = { 
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = official
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.3 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = scientist
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.4 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = commander
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.5 }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = otterleader.32
+    is_triggered_only = yes
+
+    title = "otterleader_o_event_header"
+    desc = "otterleader_option_category_off_coun"
+    picture = GFX_evt_throne_room
+
+    option = {
+        name = "trait_ruler_fertility_preacher"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = trait_ruler_fertility_preacher
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.32" }
+        }
+    }
+   
+    option = {
+        name = "trait_ruler_fertility_preacher_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = trait_ruler_fertility_preacher_2
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.32" }
+        }
+    }
+    
+    option = {
+        name = "leader_trait_shipwright"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_shipwright
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.32" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_shipwright$ II"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_shipwright_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.32" }
+        }
+    }
+
+    option = {
+        name = "otterleader_option_back"
+        hidden_effect = { 
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = official
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.3 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = scientist
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.4 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = commander
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.5 }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = otterleader.33
+    is_triggered_only = yes
+
+    title = "otterleader_o_event_header"
+    desc = "otterleader_option_category_off_adv"
+    picture = GFX_evt_throne_room
+
+    option = {
+        name = "leader_trait_frontier_spirit"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_frontier_spirit
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_frontier_spirit_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_frontier_spirit_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_frontier_spirit_3"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_frontier_spirit_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_cultural_focus"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_cultural_focus
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_cultural_focus_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_cultural_focus_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_cultural_focus_3"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_cultural_focus_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "trait_ruler_investor"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = trait_ruler_investor
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "trait_ruler_investor_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = trait_ruler_investor_2
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "trait_ruler_investor_3"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = trait_ruler_investor_3
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "trait_ruler_architectural_sense"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = trait_ruler_architectural_sense
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "trait_ruler_architectural_sense_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = trait_ruler_architectural_sense_2
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "trait_ruler_architectural_sense_3"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = trait_ruler_architectural_sense_3
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_cartographer"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_cartographer
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_cartographer_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_cartographer_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_cartographer_3"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_cartographer_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_expeditionist"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_expeditionist
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_expeditionist_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_expeditionist_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_expeditionist_3"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_expeditionist_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_reformer"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_reformer
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_reformer_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_reformer_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_reformer_3"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_reformer_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "otterleader_option_back"
+        hidden_effect = { 
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = official
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.3 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = scientist
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.4 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = commander
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.5 }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = otterleader.34
+    is_triggered_only = yes
+
+    title = "otterleader_o_event_header"
+    desc = "otterleader_option_category_off_amb"
+    picture = GFX_evt_throne_room
+
+    option = {
+        name = "trait_ruler_deep_connections"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = trait_ruler_deep_connections
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+
+    option = {
+        name = "trait_ruler_deep_connections_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = trait_ruler_deep_connections_2
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+
+    option = {
+        name = "$trait_ruler_deep_connections$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = trait_ruler_deep_connections_3
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_courtroom_training"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_courtroom_training
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_courtroom_training$ II"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_courtroom_training_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_courtroom_training$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_courtroom_training_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.33" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_overseer"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_overseer
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_overseer$ II"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_overseer_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_overseer$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_overseer_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_consul_general"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_consul_general
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_consul_general$ II"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_consul_general_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_consul_general$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_consul_general_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+    
+    option = {
+        name = "leader_trait_shadow_broker"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_shadow_broker
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_shadow_broker$ II"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_shadow_broker_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_shadow_broker$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_shadow_broker_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.34" }
+        }
+    }
+
+    option = {
+        name = "otterleader_option_back"
+        hidden_effect = { 
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = official
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.3 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = scientist
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.4 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = commander
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.5 }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = otterleader.35
+    is_triggered_only = yes
+
+    title = "otterleader_o_event_header"
+    desc = "otterleader_option_category_off_ind"
+    picture = GFX_evt_throne_room
+
+    option = {
+        name = "leader_trait_naturalist"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_naturalist
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_naturalist$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_naturalist_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_naturalist$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_naturalist_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_settler"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_settler
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_settler_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_settler_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_settler$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_settler_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_forge_focus"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_forge_focus
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_forge_focus_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_forge_focus_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_forge_focus$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_forge_focus_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_industrial_focus"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_industrial_focus
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_industrial_focus_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_industrial_focus_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_industrial_focus$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_industrial_focus_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_refinement_focus"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_refinement_focus
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_refinement_focus_2"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_refinement_focus_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_refinement_focus$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_refinement_focus_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+
+
+    option = {
+        name = "otl.n"
+        hidden_effect = { country_event = { id = "otterleader.351" } }
+    }
+    option = {
+        name = "otterleader_option_back"
+        hidden_effect = { 
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = official
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.3 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = scientist
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.4 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = commander
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.5 }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = otterleader.351
+    is_triggered_only = yes
+
+    title = "otterleader_o_event_header"
+    desc = "otterleader_option_category_off_ind"
+    picture = GFX_evt_throne_room
+
+    option = {
+        name = "leader_trait_assembler"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_assembler
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_assembler$ II"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_assembler_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_assembler$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_assembler_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_pop_focused"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_pop_focused
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_pop_focused$ II"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_pop_focused_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_pop_focused$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_pop_focused_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_distribution_lines"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_distribution_lines
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_distribution_lines$ II"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_distribution_lines_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_distribution_lines$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_distribution_lines_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+        
+    option = {
+        name = "leader_trait_manufacturer"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_manufacturer
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_manufacturer$ II"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_manufacturer_2
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "$leader_trait_manufacturer$ III"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_manufacturer_3
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.35" }
+        }
+    }
+
+    option = {
+        name = "otl.p"
+        hidden_effect = { country_event = { id = "otterleader.35" } }
+    }
+
+    option = {
+        name = "otterleader_option_back"
+        hidden_effect = { 
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = official
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.3 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = scientist
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.4 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = commander
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.5 }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = otterleader.36
+    is_triggered_only = yes
+
+    title = "otterleader_o_event_header"
+    desc = "otterleader_option_category_off_del"
+    picture = GFX_evt_throne_room
+
+    
+    option = {
+        name = "otterleader_option_back"
+        hidden_effect = { 
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = official
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.3 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = scientist
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.4 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = commander
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.5 }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = otterleader.37
+    is_triggered_only = yes
+
+    title = "otterleader_o_event_header"
+    desc = "otterleader_option_category_off_des"
+    picture = GFX_evt_throne_room
+
+    option = {
+        name = "leader_trait_urbanist"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_urbanist
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.37" }
+        }
+    }
+   
+    option = {
+        name = "leader_trait_efficient"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_efficient
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.37" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_utopian_idealist"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_utopian_idealist
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.37" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_master_diplomat"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_master_diplomat
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.37" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_supreme_organizer"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_supreme_organizer
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.37" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_galvanizer"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_galvanizer
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.37" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_peacekeeper"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_peacekeeper
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.58" }
+        }
+    }
+    
+    option = {
+        name = "leader_trait_spymaster"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_spymaster
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.37" }
+        }
+    }
+    
+    option = {
+        name = "leader_trait_totalitarian"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_totalitarian
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.37" }
+        }
+    }
+    
+    option = {
+        name = "otterleader_option_back"
+        hidden_effect = { 
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = official
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.3 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = scientist
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.4 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = commander
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.5 }
+            }
+        }
+    }
+
+}
+
+country_event = {
+    id = otterleader.38
+    is_triggered_only = yes
+
+    title = "otterleader_o_event_header"
+    desc = "otterleader_option_category_off_spe"
+    picture = GFX_evt_throne_room
+   
+    option = {
+        name = "leader_trait_shroudwalker"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_shroudwalker
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.38" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_enclave_trader"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_enclave_trader
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.38" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_xuracorp_liaison"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_xuracorp_liaison
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.38" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_riggan_liaison"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_riggan_liaison
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.38" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_muutagan_liaison"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_muutagan_liaison
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.38" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_waste_management_specialist"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_waste_management_specialist
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.38" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_nuumismatic_priest"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_nuumismatic_priest
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.38" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_prospectorium_extractor"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_prospectorium_extractor
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.38" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_prospectorium_optimizer"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_prospectorium_optimizer
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.38" }
+        }
+    }
+
+    option = {
+        name = "leader_trait_prospectorium_refiner"
+        custom_tooltip = ""
+
+        every_owned_leader = {
+            limit = {    
+                has_leader_flag = otterleader 
+            }
+            add_trait = {
+    trait = leader_trait_prospectorium_refiner
+}
+        }
+
+        hidden_effect = {
+
+            country_event = { id = "otterleader.38" }
+        }
+    }
+
+    option = {
+        name = "otterleader_option_back"
+        hidden_effect = { 
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = official
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.3 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = scientist
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.4 }
+            }
+            if = {
+                limit = { 
+                    any_owned_leader = {
+                        leader_class = commander
+                        has_leader_flag = otterleader 
+                    }
+                }                
+                
+                country_event = { id = otterleader.5 }
+            }
+        }
+    }
+}

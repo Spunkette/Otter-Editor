@@ -1,0 +1,340 @@
+otc_generic = {
+	class = "rl_standard_stars"
+
+	planet = {
+		class = star
+		orbit_distance = 0
+	}
+	
+	planet = {
+		count = 10
+
+		class = pc_gaia			
+		orbit_distance = { min = 30 max = 50 }	#distance from center, relative to previous planets orbit. ( if the previous planet was placed at distance 100 from the center, orbit_distance = 10 would put us 110 from the center ).
+		orbit_angle = { min = 90 max = 270 }						#orbit angle from previous planet, in degrees. orbit_distance and orbit_angle together makes the polar coordinate of the planet
+		size = 25							#planet size. remember that all numeric values support { min = x max = y } syntax
+		has_ring = no
+		init_effect = {
+			prevent_anomaly = yes
+			#clear_deposits = yes
+			add_deposit = d_dust_desert
+			add_deposit = d_dust_desert
+			add_deposit = d_dust_desert
+			add_deposit = d_fuming_bog
+			add_deposit = d_fuming_bog
+			add_deposit = d_fuming_bog
+			add_deposit = d_crystal_reef
+			add_deposit = d_crystal_reef
+			add_deposit = d_crystal_reef
+			#add_deposit = d_alien_pets_deposit
+			add_deposit = d_otter_district_25
+			add_deposit = d_otter_district_25 	
+
+		}
+	}
+
+}
+
+otc_food = {
+	class = "rl_standard_stars"
+
+	planet = {
+		class = star
+		orbit_distance = 0
+	}
+	
+	planet = {
+		count = 10
+
+		class = pc_gaia			
+		orbit_distance = { min = 40 max = 50 }	#distance from center, relative to previous planets orbit. ( if the previous planet was placed at distance 100 from the center, orbit_distance = 10 would put us 110 from the center ).
+		orbit_angle = { min = 90 max = 270 }						#orbit angle from previous planet, in degrees. orbit_distance and orbit_angle together makes the polar coordinate of the planet
+		size = 25								#planet size. remember that all numeric values support { min = x max = y } syntax
+		has_ring = no
+		modifiers  = none
+		init_effect = {
+			prevent_anomaly = yes
+			add_modifier = { modifier = "lush_planet" days = -1 }
+			clear_deposits = yes
+			add_deposit = d_dust_desert
+			add_deposit = d_dust_desert
+			add_deposit = d_dust_desert
+			add_deposit = d_fuming_bog
+			add_deposit = d_fuming_bog
+			add_deposit = d_fuming_bog
+			add_deposit = d_crystal_reef
+			add_deposit = d_crystal_reef
+			add_deposit = d_crystal_reef
+			add_deposit = d_alien_pets_deposit 
+			add_deposit = d_fertile_lands
+			add_deposit = d_fertile_lands
+			add_deposit = d_black_soil
+			add_deposit = d_black_soil
+			add_deposit = d_black_soil
+			add_deposit = d_black_soil
+			add_deposit = d_black_soil
+			add_deposit = d_black_soil
+			add_deposit = d_black_soil
+			add_deposit = d_teeming_reef
+			add_deposit = d_teeming_reef
+			add_deposit = d_teeming_reef
+			add_deposit = d_teeming_reef
+			add_deposit = d_teeming_reef
+			add_deposit = d_teeming_reef
+			add_deposit = d_teeming_reef
+			add_deposit = d_otter_district_25
+			add_deposit = d_otter_district_25 	
+
+		}
+	}
+}
+
+otc_mineral = {
+	class = "rl_standard_stars"
+	
+	planet = {
+		class = star
+		orbit_distance = 0
+	}
+		
+	planet = {
+		count = 10
+	
+		class = pc_gaia			
+		orbit_distance = { min = 40 max = 50 }	#distance from center, relative to previous planets orbit. ( if the previous planet was placed at distance 100 from the center, orbit_distance = 10 would put us 110 from the center ).
+		orbit_angle = { min = 90 max = 270 }						#orbit angle from previous planet, in degrees. orbit_distance and orbit_angle together makes the polar coordinate of the planet
+		size = 25								#planet size. remember that all numeric values support { min = x max = y } syntax
+		has_ring = no
+		modifiers  = none
+		init_effect = {
+			prevent_anomaly = yes
+			add_modifier = { modifier = "asteroid_impacts" days = -1 }
+			add_modifier = { modifier = "asteroid_belt" days = -1 }
+			add_modifier = { modifier = "mineral_rich" days = -1 }
+			add_modifier = { modifier = "ultra_rich" days = -1 }
+			add_modifier = { modifier = "carbon_world" days = -1 }
+			add_modifier = { modifier = "extensive_moon_system" days = -1 }
+			clear_deposits = yes
+			add_deposit = d_dust_desert
+			add_deposit = d_dust_desert
+			add_deposit = d_dust_desert
+			add_deposit = d_fuming_bog
+			add_deposit = d_fuming_bog
+			add_deposit = d_fuming_bog
+			add_deposit = d_crystal_reef
+			add_deposit = d_crystal_reef
+			add_deposit = d_crystal_reef
+			add_deposit = d_alien_pets_deposit
+			add_deposit = d_prosperous_mesa
+			add_deposit = d_prosperous_mesa
+			add_deposit = d_submerged_ore_veins
+			add_deposit = d_submerged_ore_veins
+			add_deposit = d_submerged_ore_veins
+			add_deposit = d_submerged_ore_veins
+			add_deposit = d_rich_mountain 
+			add_deposit = d_rich_mountain
+			add_deposit = d_rich_mountain
+			add_deposit = d_rich_mountain
+			add_deposit = d_rich_mountain
+			add_deposit = d_otter_district_25
+			add_deposit = d_otter_district_25 	
+	
+		}
+	}
+	
+}
+
+otc_energy = {
+	class = "rl_standard_stars"
+	
+	planet = {
+		class = star
+		orbit_distance = 0
+	}
+		
+	planet = {
+		count = 10
+	
+		class = pc_gaia			
+		orbit_distance = { min = 40 max = 50 }	#distance from center, relative to previous planets orbit. ( if the previous planet was placed at distance 100 from the center, orbit_distance = 10 would put us 110 from the center ).
+		orbit_angle = { min = 90 max = 270 }						#orbit angle from previous planet, in degrees. orbit_distance and orbit_angle together makes the polar coordinate of the planet
+		size = 25								#planet size. remember that all numeric values support { min = x max = y } syntax
+		has_ring = no
+		modifiers  = none
+		init_effect = {
+			prevent_anomaly = yes
+			add_modifier = { modifier = "hazardous_weather" days = -1 }
+			add_modifier = { modifier = "strong_magnetic_field" days = -1 }
+			clear_deposits = yes
+			add_deposit = d_dust_desert
+			add_deposit = d_dust_desert
+			add_deposit = d_dust_desert
+			add_deposit = d_fuming_bog
+			add_deposit = d_fuming_bog
+			add_deposit = d_fuming_bog
+			add_deposit = d_crystal_reef
+			add_deposit = d_crystal_reef
+			add_deposit = d_crystal_reef
+			add_deposit = d_alien_pets_deposit
+			add_deposit = d_rushing_waterfalls
+			add_deposit = d_underwater_vent
+			add_deposit = d_underwater_vent
+			add_deposit = d_underwater_vent
+			add_deposit = d_underwater_vent
+			add_deposit = d_underwater_vent
+			add_deposit = d_underwater_vent
+			add_deposit = d_underwater_vent
+			add_deposit = d_tempestous_mountain
+			add_deposit = d_tempestous_mountain
+			add_deposit = d_tempestous_mountain
+			add_deposit = d_tempestous_mountain
+			add_deposit = d_tempestous_mountain
+			add_deposit = d_tempestous_mountain
+			add_deposit = d_tempestous_mountain
+			add_deposit = d_otter_district_25
+			add_deposit = d_otter_district_25 	
+	
+		}
+	}
+	
+}
+
+otc_city = {
+	class = "rl_standard_stars"
+
+	planet = {
+		class = star
+		orbit_distance = 0
+	}
+	
+	planet = {
+		count = 10
+
+		class = pc_city	
+		orbit_distance = { min = 40 max = 50 }	#distance from center, relative to previous planets orbit. ( if the previous planet was placed at distance 100 from the center, orbit_distance = 10 would put us 110 from the center ).
+		orbit_angle = { min = 90 max = 270 }						#orbit angle from previous planet, in degrees. orbit_distance and orbit_angle together makes the polar coordinate of the planet
+		size = 25								#planet size. remember that all numeric values support { min = x max = y } syntax
+		has_ring = no
+		init_effect = {
+			prevent_anomaly = yes
+			add_deposit = d_otter_district_25
+			add_deposit = d_otter_plot_25
+		}
+	}
+
+}
+
+otc_resource = {
+	class = "rl_standard_stars"
+	asteroid_belt = {
+		type = rocky_asteroid_belt
+		radius = 60
+	}
+	asteroid_belt = {
+		type = icy_asteroid_belt
+		radius = 120
+	}
+	asteroid_belt = {
+		type = rocky_asteroid_belt
+		radius = 180
+	}
+	asteroid_belt = {
+		type = icy_asteroid_belt
+		radius = 240
+	}
+	
+	planet = {
+		count = 1
+		class = star
+		orbit_distance = 0
+		orbit_angle = 1
+		size = { min = 20 max = 30 }
+		has_ring = no
+	}
+
+	change_orbit = 60
+
+	planet = {
+		count = 18
+		class = pc_asteroid
+		orbit_distance = 0
+		orbit_angle = 20
+		init_effect = {
+			prevent_anomaly = yes
+			clear_deposits = yes
+			random_list = {
+				75 = {add_deposit = d_volatile_motes_5}
+				25 = { 
+					random_list = {
+						33 = {
+							add_deposit = d_living_metal_deposit
+                			add_deposit = d_living_metal_deposit
+                			add_deposit = d_living_metal_deposit
+                			add_deposit = d_living_metal_deposit
+							add_deposit = d_living_metal_deposit
+						}
+						33 = {
+							add_deposit = d_dark_matter_deposit_3
+							add_deposit = d_dark_matter_deposit_2
+						}
+						33 = {
+							add_deposit = d_zro_deposit_3
+							add_deposit = d_zro_deposit_2
+						}
+					}
+				} 
+			}
+			
+		}
+	}
+
+	change_orbit = 60
+
+	planet = {
+		count = 24
+		class = pc_ice_asteroid
+		orbit_distance = 0
+		orbit_angle = 15
+		init_effect = {
+			clear_deposits = yes
+			prevent_anomaly = yes
+			random_list = {
+				50 = {add_deposit = d_rare_crystals_5}
+				50 = {add_deposit = d_exotic_gases_5}
+			}
+			
+		}
+	}
+
+	change_orbit = 60
+
+	planet = {
+		count = 36
+		class = pc_asteroid
+		orbit_distance = 0
+		orbit_angle = 10
+		init_effect = {
+			prevent_anomaly = yes
+			clear_deposits = yes
+			add_deposit = d_alloys_5
+			add_deposit = d_alloys_45
+			add_deposit = d_resource_45
+			add_deposit = d_resource_5
+		}
+	}
+
+	change_orbit = 60
+
+	planet = {
+		count = 72
+		class = pc_ice_asteroid
+		orbit_distance = 0
+		orbit_angle = 5
+		init_effect = {
+			prevent_anomaly = yes
+			clear_deposits = yes
+			add_deposit = d_trade_value_5
+			add_deposit = d_trade_value_45
+		}
+	}
+}

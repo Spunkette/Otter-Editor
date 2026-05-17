@@ -1,0 +1,2851 @@
+namespace = ottereditor
+
+#Special Systems
+country_event = {
+    id = ottereditor.13
+	title = ottereditor.1.name
+	desc = ottereditor.13.desc
+	picture = GFX_evt_space_dragon_blue
+	is_triggered_only = yes	
+
+	option = {
+        name = ottereditor.130
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.130 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.131
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.131 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.132
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = ottereditor.133
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.133 }
+        }
+    }
+
+    option = {
+        name = ottereditor.134
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.134 }
+        }
+    }
+
+    option = {
+        name = ottereditor.135
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.135 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.139
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.139 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+		    country_event = { id = ottereditor.1000 }
+	    }
+	}
+}
+
+#Normal Systems
+country_event = {
+    id = ottereditor.132
+	title = ottereditor.1.name
+	desc = ottereditor.132.desc
+	picture = GFX_evt_star_yellow
+	is_triggered_only = yes	
+	  
+    option = {
+        name = ottereditor.13.k
+        
+        custom_tooltip = ottereditor.13.sys_random
+        
+        trigger = {
+            NOT = { has_global_flag = ott_spawn_adjacent }
+        }
+        
+        hidden_effect = {
+            set_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.132 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.13.l
+        
+        custom_tooltip = ottereditor.13.sys_origin
+        
+        trigger = {
+            has_global_flag = ott_spawn_adjacent
+        }
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Basic 1"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "basic_init_01"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Basic 2"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "basic_init_02"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Basic 3"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "basic_init_03"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Basic 4"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "basic_init_04"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Basic 5"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "basic_init_05"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Basic 6"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "basic_init_06"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Binary 1"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "binary_init_01"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Binary 2"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "binary_init_02"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Trinary 1"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "trinary_init_01"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Trinary 2"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "trinary_init_02"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Asteroid System"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "asteroid_init_01"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    }
+
+    option = {
+        name = "Black Hole"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "special_init_01"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    } 
+
+    option = {
+        name = "Neutron System"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "special_init_08"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    } 
+
+    option = {
+        name = "Pulsar System"
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "special_init_09"
+                }
+            }
+            country_event = { id = ottereditor.132 }
+        }
+    } 
+
+    option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.13 }
+	    }
+	}
+	
+	option = {
+        name = ottereditor.return2
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.1000 }
+	    }
+	}
+	
+	option = {
+		name = ottereditor.exit
+		
+		hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+	    }
+	}
+}
+
+#Unique Systems
+country_event = {
+    id = ottereditor.130
+	title = ottereditor.1.name
+	desc = ottereditor.13.desc
+	picture = GFX_evt_towel
+	is_triggered_only = yes	
+	
+	immediate = {
+        random_system = { limit = { has_star_flag = nuked_sol }
+            save_event_target_as = ott_sys_nuked_sol
+        }
+        random_system = { limit = { has_star_flag = primitive_sol }
+            save_event_target_as = ott_sys_primitive_sol
+        }
+        random_system = { limit = { has_star_flag = manufactory_system }
+            save_event_target_as = ott_sys_manufactory
+        }
+       # random_system = { limit = { has_star_flag = ai_system }
+       #     save_event_target_as = ott_sys_ai
+       #}
+        random_system = { limit = { has_star_flag = guardians_of_zanaam }
+            save_event_target_as = ott_sys_zanaam
+        }
+        random_system = { limit = { has_star_flag = sanctuary_system }
+            save_event_target_as = ott_sys_sanctuary
+        }
+        #random_system = { limit = { has_star_flag = hostile_system }
+        #    save_event_target_as = ott_sys_crystal
+        #}
+    }
+    
+    option = {
+        name = ottereditor.13.k
+        
+        custom_tooltip = ottereditor.13.sys_random
+        
+        trigger = {
+            NOT = { has_global_flag = ott_spawn_adjacent }
+        }
+        
+        hidden_effect = {
+            set_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.130 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.13.l
+        
+        custom_tooltip = ottereditor.13.sys_origin
+        
+        trigger = {
+            has_global_flag = ott_spawn_adjacent
+        }
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.130 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.130.i
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_nuked_sol }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_special_init_04"
+                }
+            }
+            country_event = { id = ottereditor.130 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.130.j
+        
+        trigger = {
+            exists = event_target:ott_sys_nuked_sol
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_nuked_sol }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.130 }
+        }
+    } 
+
+    option = {
+        name = ottereditor.130.g
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_primitive_sol }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_special_init_03"
+                }
+            }
+            country_event = { id = ottereditor.130 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.130.h
+        
+        trigger = {
+            exists = event_target:ott_sys_primitive_sol
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_primitive_sol }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.130 }
+        }
+    } 
+    
+    option = {
+        name = ottereditor.130.e
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_manufactory }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_crystal_manufactory_system"
+                }
+            }
+            country_event = { id = ottereditor.130 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.130.f
+        
+        trigger = {
+            exists = event_target:ott_sys_manufactory
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_manufactory }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.130 }
+        }
+	} 
+	
+    #option = {
+    #    name = ottereditor.130.c
+    #    
+    #    trigger = {
+    #        NOT = { exists = event_target:ott_sys_ai }
+    #    }
+    #    
+    #    hidden_effect = {
+    #        country_event = { id = ottereditor.22 }
+    #        
+    #        event_target:ott_sys_origin = {
+    #            spawn_system = {
+    #                min_distance = 20
+    #                max_distance = 50
+    #                initializer = "ai_system_1"
+    #            }
+    #        }
+    #        country_event = { id = ottereditor.130 }
+    #    }
+	#}
+	
+	option = {
+        name = ottereditor.130.d
+        
+        trigger = {
+            exists = event_target:ott_sys_ai
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_ai }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.130 }
+        }
+	}   
+	
+	#option = {
+    #    name = ottereditor.130.a
+    #    
+    #    trigger = {
+    #        NOT = { exists = event_target:ott_sys_crystal }
+    #    }
+    #    
+    #    hidden_effect = {
+    #        country_event = { id = ottereditor.22 }
+    #        
+    #        event_target:ott_sys_origin = {
+    #            spawn_system = {
+    #                min_distance = 20
+    #                max_distance = 50
+    #                initializer = "special_init_07"
+    #            }
+    #        }
+    #        country_event = { id = ottereditor.130 }
+    #    }
+	#}
+	
+	option = {
+        name = ottereditor.130.b
+        
+        trigger = {
+            exists = event_target:ott_sys_crystal
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_crystal }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.130 }
+        }
+	}
+	
+	option = {
+        name = galactic_features.2.name
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_zanaam }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_special_init_06"
+                }
+            }
+            country_event = { id = ottereditor.130 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.h
+        
+        trigger = {
+            exists = event_target:ott_sys_zanaam
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_zanaam }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.130 }
+        }
+	}
+
+	option = {
+        name = ottereditor.13.sanctuary
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_sanctuary }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_sanctuary_system"
+                }
+            }
+            country_event = { id = ottereditor.130 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.i
+        
+        trigger = {
+            exists = event_target:ott_sys_sanctuary
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_sanctuary }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.130 }
+        }
+	}
+	
+	
+	option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.13 }
+	    }
+	}
+	
+	option = {
+        name = ottereditor.return2
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.1000 }
+	    }
+	}
+	
+	option = {
+		name = ottereditor.exit
+		
+		hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+	    }
+	}
+}
+
+#Leviathans Systems
+country_event = {
+    id = ottereditor.131
+	title = ottereditor.1.name
+	desc = ottereditor.13.desc
+	picture = GFX_evt_space_dragon
+	is_triggered_only = yes	
+	
+	immediate = {
+        random_system = { limit = { has_star_flag = guardians_dreadnought_system }
+            save_event_target_as = ott_sys_dreadnought
+        }
+        random_system = { limit = { has_star_flag = guardians_stellarite_system }
+            save_event_target_as = ott_sys_stellarite
+        }
+        random_system = { limit = { has_star_flag = guardians_dragon_system }
+            save_event_target_as = ott_sys_dragon
+        }
+        random_system = { limit = { has_star_flag = guardians_horror_system }
+            save_event_target_as = ott_sys_horror
+        }
+        random_system = { limit = { has_star_flag = guardians_hive_system }
+            save_event_target_as = ott_sys_hive
+        }
+        random_system = { limit = { has_star_flag = guardians_technosphere_system }
+            save_event_target_as = ott_sys_sphere
+        }
+        random_system = { limit = { has_star_flag = guardians_fortress_system }
+            save_event_target_as = ott_sys_fortress
+        }
+        random_galaxy_planet = { limit = { has_planet_flag = guardians_wraith_pulsar }
+            save_event_target_as = ott_sys_wraith
+        }
+    }
+    
+    option = {
+        name = ottereditor.13.k
+        
+        custom_tooltip = ottereditor.13.sys_random
+        
+        trigger = {
+            NOT = { has_global_flag = ott_spawn_adjacent }
+        }
+        
+        hidden_effect = {
+            set_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.131 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.13.l
+        
+        custom_tooltip = ottereditor.13.sys_origin
+        
+        trigger = {
+            has_global_flag = ott_spawn_adjacent
+        }
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.131 }
+        }
+    }
+    
+    option = {
+        name = leviathans.1000.name
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_stellarite }
+        }
+        
+        allow = {
+            has_leviathans = yes
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_guardians_init_stellarites"
+                }
+            }
+            country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.a
+        
+        trigger = {
+            exists = event_target:ott_sys_stellarite
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_stellarite }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = leviathans.510.name
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_dragon }
+        }
+        
+        allow = {
+            has_leviathans = yes
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_guardians_init_dragon"
+                }
+            }
+            country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.b
+        
+        trigger = {
+            exists = event_target:ott_sys_dragon
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_dragon }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = leviathans.525.name
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_horror }
+        }
+        
+        allow = {
+            has_leviathans = yes
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_guardians_init_horror"
+                }
+            }
+            country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.c
+        
+        trigger = {
+            exists = event_target:ott_sys_horror
+        }
+        
+       hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_horror }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.131 }
+        }
+	}
+
+	option = {
+        name = leviathans.540.name
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_dreadnought }
+        }
+        
+        allow = {
+            has_leviathans = yes
+        }
+
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_guardians_init_dreadnought"
+                }
+            }
+            country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.d
+        
+        trigger = {
+            exists = event_target:ott_sys_dreadnought
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_dreadnought }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = leviathans.530.name
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_hive }
+        }
+        
+        allow = {
+            has_leviathans = yes
+        }
+
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_guardians_init_hive"
+                }
+            }
+            country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.e
+        
+        trigger = {
+            exists = event_target:ott_sys_hive
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_hive }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = leviathans.535.name
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_sphere }
+        }
+        
+        allow = {
+            has_leviathans = yes
+        }
+
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_guardians_init_technosphere"
+                }
+            }
+            country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.f
+        
+        trigger = {
+            exists = event_target:ott_sys_sphere
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_sphere }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = leviathans.515.name
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_fortress }
+        }
+        
+        allow = {
+            has_leviathans = yes
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_guardians_init_fortress"
+                }
+            }
+            country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.g
+        
+        trigger = {
+            exists = event_target:ott_sys_fortress
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_fortress }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.131 }
+        }
+	}
+
+	option = {
+        name = leviathans.545.name
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_wraith }
+        }
+        
+        allow = {
+            has_leviathans = yes
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_guardians_init_wraith"
+                }
+            }
+            country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.j
+        
+        trigger = {
+            exists = event_target:ott_sys_wraith
+        }
+        
+        hidden_effect = {
+            random_galaxy_planet = {
+                limit = { is_same_value = event_target:ott_sys_wraith }
+                save_event_target_as = ott_ping_target
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.131 }
+        }
+	}
+	
+	
+	option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.13 }
+	    }
+	}
+	
+	option = {
+        name = ottereditor.return2
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.1000 }
+	    }
+	}
+	
+	option = {
+		name = ottereditor.exit
+		
+		hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+	    }
+	}
+}
+
+#Distant Stars
+country_event = {
+    id = ottereditor.133
+	title = ottereditor.1.name
+	desc = ottereditor.13.desc
+	picture = GFX_evt_towel
+	is_triggered_only = yes	
+	
+	immediate = {
+		random_system = { limit = { has_star_flag = vechtar_zavonia_system }
+            save_event_target_as = ott_sys_vechtar_zavonia
+        }
+		random_system = { limit = { has_star_flag = guardians_hatchling_system }
+            save_event_target_as = ott_sys_guardians_init_hatchling
+        }
+		random_system = { limit = { has_star_flag = primitive_robot_system }
+            save_event_target_as = ott_sys_primitive_robot_system
+        }
+		random_system = { limit = { has_star_flag = collapse_system  }
+            save_event_target_as = ott_sys_collapse_system 
+        }
+		random_system = { limit = { has_star_flag = old_foes_system  }
+            save_event_target_as = ott_sys_old_foes_system
+        }
+		random_system = { limit = { has_star_flag = scavenger_bot_system }
+            save_event_target_as = ott_sys_scavenger_system
+        }
+		random_system = { limit = { has_star_flag = living_planet_system }
+            save_event_target_as = ott_sys_living_planet_system
+        }
+		random_system = { limit = { has_star_flag = elderly_tiyanki_system }
+            save_event_target_as = ott_sys_elderly_tiyanki_system
+        }
+		random_system = { limit = { has_star_flag = escape_pod_system }
+            save_event_target_as = ott_sys_distar_pod_system
+        }
+		random_system = { limit = { has_star_flag = phaseshift_system }
+            save_event_target_as = ott_sys_distar_phaseshift_system
+        }
+		random_system = { limit = { has_star_flag = time_loop_world_system }
+            save_event_target_as = ott_sys_time_loop_world_system
+        }
+		random_system = { limit = { has_star_flag = superflare_system }
+            save_event_target_as = ott_sys_superflare_system
+        }
+    }
+    
+    option = {
+        name = ottereditor.13.k
+        
+        custom_tooltip = ottereditor.13.sys_random
+        
+        trigger = {
+            NOT = { has_global_flag = ott_spawn_adjacent }
+        }
+        
+        hidden_effect = {
+            set_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.133 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.13.l
+        
+        custom_tooltip = ottereditor.13.sys_origin
+        
+        trigger = {
+            has_global_flag = ott_spawn_adjacent
+        }
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.133 }
+        }
+    }
+	
+	option = {
+        name = ottereditor.13.d1
+        
+        trigger = {
+            exists = event_target:ott_sys_vechtar_zavonia
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_vechtar_zavonia}
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.vechtar_zavonia
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_vechtar_zavonia }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_vechtar_zavonia_system"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.d2
+        
+        trigger = {
+            exists = event_target:ott_sys_guardians_init_hatchling
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_guardians_init_hatchling}
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.guardians_init_hatchling
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_guardians_init_hatchling }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_guardians_init_hatchling"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.d3
+        
+        trigger = {
+            exists = event_target:ott_sys_primitive_robot_system
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_primitive_robot_system }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.primitive_robot_system
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_primitive_robot_system }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_primitive_robot_system"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.d4
+        
+        trigger = {
+            exists = event_target:ott_sys_collapse_system
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_collapse_system }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.collapse_system
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_collapse_system }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_collapse_system"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.d5
+        
+        trigger = {
+            exists = event_target:ott_sys_old_foes_system
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_old_foes_system }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.old_foes_system
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_old_foes_system }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_old_foes_system"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.d6
+        
+        trigger = {
+            exists = event_target:ott_sys_scavenger_system
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_scavenger_system }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.scavenger_system
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_scavenger_system }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_scavenger_system"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+		option = {
+        name = ottereditor.13.d7
+        
+        trigger = {
+            exists = event_target:ott_sys_living_planet_system
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_living_planet_system }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.living_planet_system
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_living_planet_system }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_living_planet_system"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.d8
+        
+        trigger = {
+            exists = event_target:ott_sys_elderly_tiyanki_system
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_elderly_tiyanki_system }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.elderly_tiyanki_system
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_elderly_tiyanki_system }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_elderly_tiyanki_system"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.d9
+        
+        trigger = {
+            exists = event_target:ott_sys_distar_pod_system
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_distar_pod_system }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.distar_pod_system
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_distar_pod_system }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_distar_pod_system"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.d10
+        
+        trigger = {
+            exists = event_target:ott_sys_distar_phaseshift_system
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_distar_phaseshift_system }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.distar_phaseshift_system
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_distar_phaseshift_system }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_distar_phaseshift_system"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.d11
+        
+        trigger = {
+            exists = event_target:ott_sys_time_loop_world_system
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_time_loop_world_system }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.time_loop_world_system
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_time_loop_world_system }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_time_loop_world_system"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.d12
+        
+        trigger = {
+            exists = event_target:ott_sys_superflare_system
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_superflare_system }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.superflare_system
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_superflare_system }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_superflare_system"
+                }
+            }
+            country_event = { id = ottereditor.133 }
+        }
+	}
+	
+	
+	option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.13 }
+	    }
+	}
+	
+	option = {
+        name = ottereditor.return2
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.1000 }
+	    }
+	}
+	
+	option = {
+		name = ottereditor.exit
+		
+		hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+	    }
+	}
+}
+
+#Ancient Relics
+country_event = {
+    id = ottereditor.134
+	title = ottereditor.1.name
+	desc = ottereditor.13.desc
+	picture = GFX_evt_towel
+	is_triggered_only = yes	
+	
+	immediate = {
+		random_system = { limit = { has_star_flag = mechanocalibrator_system }
+            save_event_target_as = ott_sys_mechanocalibrator
+        }
+		random_system = { limit = { has_star_flag = relic_system_1 }
+            save_event_target_as = ott_sys_relic_system_1
+        }
+		random_system = { limit = { has_star_flag = relic_system_4 }
+            save_event_target_as = ott_sys_relic_system_4
+        }
+    }
+    
+    option = {
+        name = ottereditor.13.k
+        
+        custom_tooltip = ottereditor.13.sys_random
+        
+        trigger = {
+            NOT = { has_global_flag = ott_spawn_adjacent }
+        }
+        
+        hidden_effect = {
+            set_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.134 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.13.l
+        
+        custom_tooltip = ottereditor.13.sys_origin
+        
+        trigger = {
+            has_global_flag = ott_spawn_adjacent
+        }
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.134 }
+        }
+    }
+	
+	option = {
+        name = ottereditor.13.r1
+        
+        trigger = {
+            exists = event_target:ott_sys_mechanocalibrator
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_mechanocalibrator }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.134 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.mechanocalibrator
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_mechanocalibrator }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_mechanocalibrator_system"
+                }
+            }
+            country_event = { id = ottereditor.134 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.r2
+        
+        trigger = {
+            exists = event_target:ott_sys_relic_system_1
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_relic_system_1 }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.134 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.relic_system_1
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_relic_system_1 }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_relic_system_1"
+                }
+            }
+            country_event = { id = ottereditor.134 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.r3
+        
+        trigger = {
+            exists = event_target:ott_sys_relic_system_4
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_relic_system_4 }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.134 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.relic_system_4
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_relic_system_4 }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_relic_system_4"
+                }
+            }
+            country_event = { id = ottereditor.134 }
+        }
+	}
+	
+	
+	option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.13 }
+	    }
+	}
+	
+	option = {
+        name = ottereditor.return2
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.1000 }
+	    }
+	}
+	
+	option = {
+		name = ottereditor.exit
+		
+		hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+	    }
+	}
+}
+
+#Federation
+country_event = {
+    id = ottereditor.135
+	title = ottereditor.1.name
+	desc = ottereditor.13.desc
+	picture = GFX_evt_towel
+	is_triggered_only = yes	
+	
+	immediate = {
+		random_system = { limit = { has_star_flag = planet_with_too_many_moons_system }
+            save_event_target_as = ott_sys_planet_with_too_many_moons_system
+        }
+		random_system = { limit = { has_star_flag = wenkwort_system}
+            save_event_target_as = ott_sys_wenkwort_initializer
+        }
+       # random_system = { limit = { has }
+       # save_event_target_as = ott_sys_hauer_system_initializer
+       # }
+    }
+    
+    option = {
+        name = ottereditor.13.k
+        
+        custom_tooltip = ottereditor.13.sys_random
+        
+        trigger = {
+            NOT = { has_global_flag = ott_spawn_adjacent }
+        }
+        
+        hidden_effect = {
+            set_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.135 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.13.l
+        
+        custom_tooltip = ottereditor.13.sys_origin
+        
+        trigger = {
+            has_global_flag = ott_spawn_adjacent
+        }
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.135 }
+        }
+    }
+	
+	option = {
+        name = ottereditor.13.f1
+        
+        trigger = {
+            exists = event_target:ott_sys_hauer_system_initializer
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_hauer_system_initializer }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.135 }
+        }
+	}
+	
+	#option = {
+    #    name = ottereditor.13.hauer_system_initializer
+    #    
+    #    trigger = {
+    #        NOT = { exists = event_target:ott_sys_hauer_system_initializer }
+    #    }
+    #    
+    #    hidden_effect = {
+    #        country_event = { id = ottereditor.22 }
+    #        
+    #        event_target:ott_sys_origin = {
+    #            spawn_system = {
+    #                min_distance = 20
+    #                max_distance = 50
+    #                initializer = "ott_hauer_system_initializer"
+    #            }
+    #        }
+    #        country_event = { id = ottereditor.135 }
+    #    }
+	#}
+	
+	option = {
+        name = ottereditor.13.f2
+        
+        trigger = {
+            exists = event_target:ott_sys_planet_with_too_many_moons_system
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_planet_with_too_many_moons_system}
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.135 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.planet_with_too_many_moons_system
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_planet_with_too_many_moons_system }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_planet_with_too_many_moons_system"
+                }
+            }
+            country_event = { id = ottereditor.135 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.f3
+        
+        trigger = {
+            exists = event_target:ott_sys_wenkwort_initializer
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_wenkwort_initializer }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.135 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.13.wenkwort_initializer
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_wenkwort_initializer }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_wenkwort_initializer"
+                }
+            }
+            country_event = { id = ottereditor.135 }
+        }
+	}
+	
+	
+	option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.13 }
+	    }
+	}
+	
+	option = {
+        name = ottereditor.return2
+        
+        hidden_effect = {
+		    country_event = { id = ottereditor.1000 }
+	    }
+	}
+	
+	option = {
+		name = ottereditor.exit
+		
+		hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+	    }
+	}
+}
+
+#Cheat Systems
+
+country_event = {
+    id = ottereditor.139
+	title = ottereditor.1.name
+	desc = ottereditor.139.desc
+	picture = GFX_evt_star_yellow
+	is_triggered_only = yes	
+	  
+    option = {
+        name = ottereditor.13.k
+        
+        custom_tooltip = ottereditor.13.sys_random
+        
+        trigger = {
+            NOT = { has_global_flag = ott_spawn_adjacent }
+        }
+        
+        hidden_effect = {
+            set_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.139 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.13.l
+        
+        custom_tooltip = ottereditor.13.sys_origin
+        
+        trigger = {
+            has_global_flag = ott_spawn_adjacent
+        }
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.139 }
+        }
+    }
+
+    option = {
+        name = otc_generic
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 10
+                    max_distance = 50
+                    initializer = "otc_generic"
+                }
+            }
+            country_event = { id = ottereditor.139 }
+        }
+    }
+
+    option = {
+        name = otc_food
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 10
+                    max_distance = 50
+                    initializer = "otc_food"
+                }
+            }
+            country_event = { id = ottereditor.139 }
+        }
+    }
+
+    option = {
+        name = otc_mineral
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 10
+                    max_distance = 50
+                    initializer = "otc_mineral"
+                }
+            }
+            country_event = { id = ottereditor.139 }
+        }
+    }
+
+    option = {
+        name = otc_energy
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 10
+                    max_distance = 50
+                    initializer = "otc_energy"
+                }
+            }
+            country_event = { id = ottereditor.139 }
+        }
+    }
+
+    option = {
+        name = otc_city
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 10
+                    max_distance = 50
+                    initializer = "otc_city"
+                }
+            }
+            country_event = { id = ottereditor.139 }
+        }
+    }
+
+    option = {
+        name = otc_resource
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 10
+                    max_distance = 50
+                    initializer = "otc_resource"
+                }
+            }
+            country_event = { id = ottereditor.139 }
+        }
+    }
+
+    option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.13 }
+	    }
+	}
+	
+	option = {
+        name = ottereditor.return2
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.1000 }
+	    }
+	}
+	
+	option = {
+		name = ottereditor.exit
+		
+		hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+	    }
+	}
+}
+
+#Ruined Megastructures
+country_event = {
+    id = ottereditor.21
+	title = ottereditor.1.name
+	desc = ottereditor.13.desc
+	picture = GFX_evt_ringworld
+	is_triggered_only = yes	
+	
+	immediate = {
+        random_system = { limit = { has_star_flag = ruined_dyson_system }
+            save_event_target_as = ott_sys_dyson
+        }
+        random_system = { limit = { has_star_flag = ruined_nexus_system }
+            save_event_target_as = ott_sys_nexus
+        }
+        random_system = { limit = { has_star_flag = ruined_sentry_system }
+            save_event_target_as = ott_sys_sentry
+        }
+        random_system = { limit = { has_star_flag = ruined_ring_system }
+            save_event_target_as = ott_sys_ring
+        }
+        random_system = { limit = { has_star_flag = ruined_matter_decompressor_system }
+        save_event_target_as = ott_sys_matter_decompressor
+        }
+        random_system = { limit = { has_star_flag = ruined_strategic_coordination_center_system }
+        save_event_target_as = ott_sys_strategic_coordination_center
+        }
+        random_system = { limit = { has_star_flag = ruined_mega_art_installation_system }
+        save_event_target_as = ott_sys_mega_art_installation
+        }
+        random_system = { limit = { has_star_flag = ruined_interstellar_assembly_system }
+        save_event_target_as = ott_sys_interstellar_assembly
+        }
+		random_system = { limit = { has_star_flag = ruined_mega_shipyard_system }
+        save_event_target_as = ott_sys_mega_shipyard_init_01
+        }   
+    }
+    
+    option = {
+        name = ottereditor.13.k
+        
+        custom_tooltip = ottereditor.13.sys_random
+        
+        trigger = {
+            NOT = { has_global_flag = ott_spawn_adjacent }
+        }
+        
+        hidden_effect = {
+            set_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.21 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.13.l
+        
+        custom_tooltip = ottereditor.13.sys_origin
+        
+        trigger = {
+            has_global_flag = ott_spawn_adjacent
+        }
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+            country_event = { id = ottereditor.21 }
+        }
+    }
+    
+    option = {
+        name = dyson_sphere_ruined
+        
+        trigger = {
+            host_has_dlc = "Utopia"
+            NOT = { exists = event_target:ott_sys_dyson }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_dyson_sphere_init_01"
+                }
+            }
+            country_event = { id = ottereditor.21 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.21.c
+        
+        trigger = {
+            exists = event_target:ott_sys_dyson
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_dyson }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.21 }
+        }
+	}
+	
+	option = {
+        name = think_tank_ruined
+        
+        trigger = {
+            host_has_dlc = "Utopia"
+            NOT = { exists = event_target:ott_sys_nexus }
+        }
+        
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_science_nexus_init_01"
+                }
+            }
+            country_event = { id = ottereditor.21 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.21.d
+        
+        trigger = {
+            host_has_dlc = "Utopia"
+            exists = event_target:ott_sys_nexus
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_nexus }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.21 }
+        }
+	}
+	
+	option = {
+        name = spy_orb_ruined
+        
+        trigger = {
+            host_has_dlc = "Utopia"
+            NOT = { exists = event_target:ott_sys_sentry }
+        }
+
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_sentry_array_init_01"
+                }
+            }
+            country_event = { id = ottereditor.21 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.21.e
+        
+        trigger = {
+            exists = event_target:ott_sys_sentry
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_sentry }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.21 }
+        }
+	}
+	
+	option = {
+        name = utopia.2016.name
+        
+        trigger = {
+            host_has_dlc = "Utopia"
+            NOT = { exists = event_target:ott_sys_ring }
+        }
+
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_ring_world_init_01"
+                }
+            }
+            country_event = { id = ottereditor.21 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.21.f
+        
+        trigger = {
+            exists = event_target:ott_sys_ring
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_ring }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.21 }
+        }
+    }
+    
+    option = {
+        name = matter_decompressor_ruined
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_matter_decompressor }
+        }
+
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_megacorp_matter_decompressor_init_01"
+                }
+            }
+            country_event = { id = ottereditor.21 }
+        }
+    }
+    
+    option = {
+        name = ottereditor.21.g
+        
+        trigger = {
+            exists = event_target:ott_sys_matter_decompressor
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_matter_decompressor }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.21 }
+        }
+    }
+
+    option = {
+        name = strategic_coordination_center_ruined
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_strategic_coordination_center }
+        }
+
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_megacorp_strategic_coordination_center_init_01"
+                }
+            }
+            country_event = { id = ottereditor.21 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.21.h
+        
+        trigger = {
+            exists = event_target:ott_sys_strategic_coordination_center
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_strategic_coordination_center }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.21 }
+        }
+    }
+    
+    option = {
+        name = mega_art_installation_ruined
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_mega_art_installation }
+        }
+
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_megacorp_mega_art_installation_init_01"
+                }
+            }
+            country_event = { id = ottereditor.21 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.21.i
+        
+        trigger = {
+            exists = event_target:ott_sys_mega_art_installation
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_mega_art_installation }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.21 }
+        }
+    }
+    
+    option = {
+        name = interstellar_assembly_ruined
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_interstellar_assembly }
+        }
+
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_megacorp_interstellar_assembly_init_01"
+                }
+            }
+            country_event = { id = ottereditor.21 }
+        }
+	}
+	
+	option = {
+        name = ottereditor.21.j
+        
+        trigger = {
+            exists = event_target:ott_sys_interstellar_assembly
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_interstellar_assembly }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.21 }
+        }
+	}
+
+	option = {
+        name = mega_shipyard_ruined
+        
+        trigger = {
+            NOT = { exists = event_target:ott_sys_mega_shipyard_init_01 }
+        }
+
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_mega_shipyard_init_01"
+                }
+            }
+            country_event = { id = ottereditor.21 }
+        }
+	}
+  
+	option = {
+        name = ottereditor.21.k
+        
+        trigger = {
+            exists = event_target:ott_sys_mega_shipyard_init_01
+        }
+        
+        hidden_effect = {
+            random_system = {
+                limit = { is_same_value = event_target:ott_sys_mega_shipyard_init_01 }
+                random_system_planet = {
+                    limit = { is_star = yes }
+                    save_event_target_as = ott_ping_target
+                }
+            }
+		    country_event = { id = ottereditor.14 }
+		    country_event = { id = ottereditor.21 }
+        }
+	}
+
+    option = {
+        name = ottereditor.21.l
+        
+
+        hidden_effect = {
+            country_event = { id = ottereditor.22 }
+            
+            event_target:ott_sys_origin = {
+                spawn_system = {
+                    min_distance = 20
+                    max_distance = 50
+                    initializer = "ott_distantstars_init_00"
+                }
+            }
+            country_event = { id = ottereditor.21 }
+        }
+	}
+
+	
+	option = {
+        name = ottereditor.return
+        
+        hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+		    country_event = { id = ottereditor.12 }
+	    }
+	}
+	
+	option = {
+		name = ottereditor.exit
+		
+		hidden_effect = {
+            remove_global_flag = ott_spawn_adjacent
+	    }
+	}
+}
+
+
